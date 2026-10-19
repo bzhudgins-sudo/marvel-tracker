@@ -39,3 +39,4 @@ input[type=search]{background:var(--card);border:1px solid var(--line);color:var
 .page{padding:0 14px}.mini .mrow{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--line);font-size:13px}.mrow span{color:var(--mut);white-space:nowrap}.mrow.done a{text-decoration:line-through;opacity:.6}
 .rank li{margin:4px 0}.big{font-size:18px;font-weight:700}
 @media(min-width:700px){body{max-width:760px;margin:0 auto}.paths{grid-template-columns:repeat(3,1fr)}}
+#menu[hidden]{display:none!important}
