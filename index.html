@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'">
+<title>MCU Tracker</title>
+<meta name="theme-color" content="#121214"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="MCU Tracker">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="top"><h1><a href="#/">MCU <span>Tracker</span></a></h1><button id="menuBtn" aria-label="Menu">☰</button></div>
+<nav id="menu" hidden><a href="#/">Watchlist</a><a href="#/before">Watch before…</a><a href="#/phases">Phases</a><a href="#/years">By year</a><a href="#/services">Where to watch</a><a href="#/ranked">Top rated</a><a href="#/runtime">How long is it?</a><a href="#/timeline">Story vs release</a><a href="#/settings">Backup &amp; settings</a><a href="#/whatsnew">What's new</a></nav>
+</header>
+<div id="whatsnew" class="notice" hidden></div>
+<main id="view"></main>
+<button id="fab" class="fab">📅 Create Schedule</button>
+<div id="drawer" class="drawer" hidden><div class="dhead"><b>Viewing Planner</b><button id="drawerClose">✕ Close</button></div><div id="drawerBody"></div></div>
+<div id="modal" class="modal" hidden><div class="mbox"><button class="mclose" id="modalClose">✕</button><div id="modalBody"></div></div></div>
+<script src="data.js"></script><script src="planner.js"></script><script src="app.js"></script></body></html>
